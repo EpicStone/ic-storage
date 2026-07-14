@@ -166,6 +166,11 @@ hash = "701134e6c4934f513e261fa08df341d06f6c5bb3a35c0a4eb7ce7b2c855c9b47"
 metafile = true
 
 [[files]]
+file = "mods/carbon-config.pw.toml"
+hash = "9d6a92be7dd8b99f3bc9694feff766cb62fdee2c252acaa7668d321651c061c0"
+metafile = true
+
+[[files]]
 file = "mods/chunk-loaders.pw.toml"
 hash = "b8500a99239ba9de8f7d980f73e33308c329e0b4fbe5ff6ea2256a82053f017d"
 metafile = true

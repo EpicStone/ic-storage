@@ -1,0 +1,13 @@
+name = "Carbon Config"
+filename = "CarbonConfig-1.19.2-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1jDdpgcc/versions/HMD2FUea/CarbonConfig-1.19.2-2.0.2.jar"
+hash-format = "sha512"
+hash = "ef8c39e03414e727e72d297f568faf104af4b6ad3861941653f6692dac5b374943d9d4b0550fe22e1525e5e875d3543c9b5474c4fa621839b6bf356ffe3b750a"
+
+[update]
+[update.modrinth]
+mod-id = "1jDdpgcc"
+version = "HMD2FUea"
