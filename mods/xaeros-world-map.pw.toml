@@ -1,0 +1,13 @@
+name = "Xaero's World Map"
+filename = "xaeroworldmap-forge-1.19.2-1.43.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/8EdyPFo4/xaeroworldmap-forge-1.19.2-1.43.0.jar"
+hash-format = "sha512"
+hash = "4a43ef26023cbfe2a4a655c22c5432e39e0f68deb2b5063528d3e86867728b539a527e9dc2b42c91167dede1d34ebd1c823ff5c9cd72cfd06e8a5c989ec65594"
+
+[update]
+[update.modrinth]
+mod-id = "NcUtCpym"
+version = "8EdyPFo4"

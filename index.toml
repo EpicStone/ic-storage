@@ -161,8 +161,23 @@ file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "1be3c626f8c8e445e57444f2559dc590edafc75b6c8c18d4599703dbc614a7e8"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "9d463025e15c5801f58f95b3c7f311e689c5b463876c67def4d36d7a8bcdcba8"
+metafile = true
+
+[[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "701134e6c4934f513e261fa08df341d06f6c5bb3a35c0a4eb7ce7b2c855c9b47"
+metafile = true
+
+[[files]]
+file = "mods/buildcraft-community-edition.pw.toml"
+hash = "0b2c870892e138db3ae4b12e7b12e6736814ba37cfca30719fc9041a99c40812"
 metafile = true
 
 [[files]]
@@ -173,6 +188,11 @@ metafile = true
 [[files]]
 file = "mods/chunk-loaders.pw.toml"
 hash = "b8500a99239ba9de8f7d980f73e33308c329e0b4fbe5ff6ea2256a82053f017d"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "728c1843aea1060f3a0566000d6a6c50f86e8194f871505752743058bee4c29a"
 metafile = true
 
 [[files]]
@@ -191,6 +211,16 @@ hash = "489a1768492ab36caf29b9106a6fc61f4e81919a856510d6ad84347bb96d6bd8"
 metafile = true
 
 [[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "adfb1f8e1b8a358f69a750045fe4e21180b3350d48dc07295d80502265fb68c3"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "0a44a0ad8c4de01ce840f0c36a8eb2edb86fe6b7a61e1c7f87ac58cd5a65c0d3"
+metafile = true
+
+[[files]]
 file = "mods/ic2classic.pw.toml"
 hash = "215b8ac8e7c55c1436722f09edcef671ce26553954b2b52c081017cbdac03f89"
 metafile = true
@@ -206,8 +236,23 @@ hash = "e91d65f26559e740d84031dd4f8a81d69a4a97efdf7627609b9b2623e9d4f689"
 metafile = true
 
 [[files]]
+file = "mods/light-overlay.pw.toml"
+hash = "f43d81c21ee75f1ca04865958e5c3da4971f0ff824b82359e85ce5f765a9b92f"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6c5e1d646bee1575bd994996b4428e0fe16c6a0bfc0fbab5c6fa0c8c35547863"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "e0cbe5dbdbece52f9471e318cabec09569b95c35ed72e568b015e2d9c5d3c9dc"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "83ded3c3c966139b0f657f21d540f7230463eeb0c79c530ad4b44a3ede6856e5"
 metafile = true
 
 [[files]]
@@ -231,6 +276,11 @@ hash = "aa38c63caa3bd67c1673ccc3022354d58440c3c7a5c6c83c2fd2930b9eeec562"
 metafile = true
 
 [[files]]
-file = "resourcepacks/xearo-zh-cn.pw.toml"
-hash = "eb792fcb8d0b6eba7a230f4e57a5ae9f29d15a273c39be3238a5f5ae8e22d0e8"
+file = "mods/xaeros-minimap.pw.toml"
+hash = "c87f0bd4af5365fb5cba1869441c45a2a368fa84b653dfd64a9d4ba700dede23"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "ca907ec5a1c39494b567133b3ef5205bba931da355dfe59896517311c9f13f18"
 metafile = true
