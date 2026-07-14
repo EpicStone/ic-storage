@@ -1,0 +1,13 @@
+name = "IC2Classic"
+filename = "IC2Classic-1.19.2-2.1.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nIaMQHTd/versions/2qiFT5Hw/IC2Classic-1.19.2-2.1.3.3.jar"
+hash-format = "sha512"
+hash = "6ddb49ce8f1e0e2cd56834987bea8d4f6ddf9407a93d996dfdf6d691c999f3cf10d931ef8ac266db08aefd178b754b8615c6022a89d689cb048f0fd9719ede20"
+
+[update]
+[update.modrinth]
+mod-id = "nIaMQHTd"
+version = "2qiFT5Hw"

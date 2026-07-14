@@ -1,0 +1,13 @@
+name = "ic-1.19.2"
+author = "epic_st"
+version = "1.19.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8fb1b372d1db60635e2dbe34ac1ebb7f08bd2848db78cd16a9e17eb2863e7e5c"
+
+[versions]
+forge = "43.5.2"
+minecraft = "1.19.2"

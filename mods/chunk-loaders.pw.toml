@@ -1,0 +1,13 @@
+name = "Chunk Loaders"
+filename = "chunkloaders-1.2.9-forge-mc1.19.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t1VgucWo/versions/viu9OEbV/chunkloaders-1.2.9-forge-mc1.19.2.jar"
+hash-format = "sha512"
+hash = "8688909dd740de4c7e43828e01295c6ca624c882c92f92934826002708434b49fd5185a6181c5283562016fffd777c24f738171d6e27d1f8156fb8494e8f060d"
+
+[update]
+[update.modrinth]
+mod-id = "t1VgucWo"
+version = "viu9OEbV"

@@ -1,0 +1,295 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "eb2bdab461d304226bb74ac439c20e6199d84ed2ade7f7d31b3d504c5fab2acf"
+
+[[files]]
+file = "config/biomesoplenty/generation.toml"
+hash = "9de600b6c85029f74a7549a6f7074065ac55310666c54bebd4c3bf573b0379d7"
+
+[[files]]
+file = "config/carbonconfig.cfg"
+hash = "f733297a90777a8317e1c9d38691a755605cb05063babc898c6ac3c2fd90e7c0"
+
+[[files]]
+file = "config/chunkloaders-common.toml"
+hash = "32d00ef84a71f82450eb463bdb0c7f977d6fadda7acd631023cfd3479c90439b"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
+
+[[files]]
+file = "config/embeddium-mixins.properties"
+hash = "66bbef3dd895941e28db52d85ef5e8a1ecda6dc26377a47ff6dc623ece2f73fa"
+
+[[files]]
+file = "config/embeddium-options.json"
+hash = "ea0b37015b68a1af08cd0b86bd523840bd810571d3305d90ac085b4a67f0fd0f"
+
+[[files]]
+file = "config/fallingtree.json"
+hash = "3cb918be192a7a0d3d61fce8ceba4ed9dce2f951182d83882fe8ec70adc4d09c"
+
+[[files]]
+file = "config/fml.toml"
+hash = "eb5434c7520284945763f461841e91da86895a70324e13218a07824f81e5ec87"
+
+[[files]]
+file = "config/forestry-client.toml"
+hash = "f6c787be4fd2bd4f820b03c8e8de8183b98907a1056b515dc6cedcd47056aeef"
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "fa8ee71584f7253b153e6401a696ea4e6c19a219978c9a02c51d1ffba847730c"
+
+[[files]]
+file = "config/forge-common.toml"
+hash = "a440d2a7ce939ef3c462475555a9a188263aebdbf13db600de3f01d9d312970c"
+
+[[files]]
+file = "config/forge-resource-caching.toml"
+hash = "acfdb749a28106463b96980100a7e542b0b2bc3f9c9464196e0765a4f1c39061"
+
+[[files]]
+file = "config/ic2c/ic2.cfg"
+hash = "0ade7912190537367c703d2f2ac79e8e3b237c0cd392a37428fe9ebe631be234"
+
+[[files]]
+file = "config/jei/blacklist.cfg"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/jei/ingredient-list-mod-sort-order.ini"
+hash = "0f83e601572b32d9c442fd1ec247f7b6fac543834d3a0fd0df5831d11a3a7123"
+
+[[files]]
+file = "config/jei/ingredient-list-type-sort-order.ini"
+hash = "39b5426fb7faf645a83c210d457352b05f64859d4b9adb58242c113c2c8e6878"
+
+[[files]]
+file = "config/jei/jei-client.ini"
+hash = "95c8a1d0bf72b8fc39a97b6093922d7ec7e3b968ff799e3f3b69a5c04b37a7c8"
+
+[[files]]
+file = "config/jei/jei-colors.ini"
+hash = "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e"
+
+[[files]]
+file = "config/jei/jei-debug.ini"
+hash = "eec2ce88c94464d59596fa99776e9e04fdfa2287b238d1d98adb45cfbf77a773"
+
+[[files]]
+file = "config/jei/jei-mod-id-format.ini"
+hash = "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3"
+
+[[files]]
+file = "config/jei/recipe-category-sort-order.ini"
+hash = "40e1d0ab5442ea1852bc2579c06d378c892409a9b8f475afd5d85644de3feed6"
+
+[[files]]
+file = "config/patchouli-client.toml"
+hash = "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
+
+[[files]]
+file = "config/terrablender.toml"
+hash = "59d79e8bc4a42e678196a7164e5841a9803f8684f1b52b9944ce554c9f353691"
+
+[[files]]
+file = "config/theoneprobe-client.toml"
+hash = "671e5a3192c77d8f848e721bd8a5be8c32389c2fb5f1f632836716c488d24d40"
+
+[[files]]
+file = "config/theoneprobe-common.toml"
+hash = "aaef914fb579e6bbc2cce771d8c9797e82f55c4847720ba615cf5d456a56ce4b"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "abe0bfebdae97fe48514e58f28a0723050577a5427892c49a46eece6a56e4f3c"
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "0e82db82f27437111a9e96de22c40537156c44e4988a50f4e4ab337c9c17dc0f"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "mods/BiomesOPlenty-1.19.2-17.1.2.544.jar"
+hash = "aca24ab5fdef2529da5d1b56ebc19f297321ddb1091d4f3873e8b65381ce653c"
+
+[[files]]
+file = "mods/CarbonConfig-1.19.2-2.0.2.jar"
+hash = "32f07194e3d48682a50779e7b1cd7b19b725c114beab0abc4738876cc63b35b4"
+
+[[files]]
+file = "mods/FallingTree-1.19.2-3.10.1.jar"
+hash = "9c9dfc59e8023a217eb996d0e959839e3f6c9bc118a71f10fbfc22a6c4fab836"
+
+[[files]]
+file = "mods/IC2Classic-1.19.2-2.1.3.3.jar"
+hash = "9dfd8af1d1d20738851eaa578233e4986d0fcea229a64a46d48885afc80e9f99"
+
+[[files]]
+file = "mods/Patchouli-1.19.2-77.jar"
+hash = "ac3310decfc55493bd5b07da1ffb000f6be7a6cc24b3112088263d4cc64d100a"
+
+[[files]]
+file = "mods/TerraBlender-forge-1.19.2-2.0.1.166.jar"
+hash = "54215caf3ac7d79d79df4a20614f3617ee9e2531322ea28231e22b8123bdb2f4"
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "701134e6c4934f513e261fa08df341d06f6c5bb3a35c0a4eb7ce7b2c855c9b47"
+metafile = true
+
+[[files]]
+file = "mods/chunk-loaders.pw.toml"
+hash = "b8500a99239ba9de8f7d980f73e33308c329e0b4fbe5ff6ea2256a82053f017d"
+metafile = true
+
+[[files]]
+file = "mods/chunkloaders-1.2.9-forge-mc1.19.2.jar"
+hash = "35bbb0bae54686654fe37be22485a3f38b549326110833096af129264681927c"
+
+[[files]]
+file = "mods/curios-forge-1.19.2-5.1.6.4.jar"
+hash = "1f7742d6c4f6b6cd8d106e54181255c2d264194ba232d42901ef90da6b91e635"
+
+[[files]]
+file = "mods/embeddium-0.3.18.1+mc1.19.2.jar"
+hash = "247343f0c32410279bd85eae4ef1125141b6e29b9044f82ba0db4bbad1e61a06"
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "c24f52cac1754f1c4632becc987ed39cd5a31c49b79e6a351149b343ac26374b"
+metafile = true
+
+[[files]]
+file = "mods/falling-tree.pw.toml"
+hash = "b5f5ad1499a895f3622ebc5e0ea6294b3733dc2f9888e77355822e470b6d4931"
+metafile = true
+
+[[files]]
+file = "mods/forestry-1.19.2-1.0.16.jar"
+hash = "0ed02fc0f5f2531fdac7d0dfb31394643f04b1173deb8f48ea1d03071be11098"
+
+[[files]]
+file = "mods/forestry-community-edition.pw.toml"
+hash = "489a1768492ab36caf29b9106a6fc61f4e81919a856510d6ad84347bb96d6bd8"
+metafile = true
+
+[[files]]
+file = "mods/ic2classic.pw.toml"
+hash = "215b8ac8e7c55c1436722f09edcef671ce26553954b2b52c081017cbdac03f89"
+metafile = true
+
+[[files]]
+file = "mods/ironchest-1.19.2-14.2.7.jar"
+hash = "be0fa8b6a91aebfa7ec585b8fda137c8f0ab5749441a43b7b82e6329d2157883"
+
+[[files]]
+file = "mods/ironchests.pw.toml"
+hash = "91e0cdba87bc20d7cda0758b3ceeb58b7951a45dad0cbeec09dafd7db4acaa1e"
+metafile = true
+
+[[files]]
+file = "mods/jei-1.19.2-forge-11.8.1.1035.jar"
+hash = "be18a8ff511bdcd5dc0c5d03728d905e6693bfbf0185a1bfea01d42096704c70"
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "e91d65f26559e740d84031dd4f8a81d69a4a97efdf7627609b9b2623e9d4f689"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "e0cbe5dbdbece52f9471e318cabec09569b95c35ed72e568b015e2d9c5d3c9dc"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642configlib-1.1.8-forge-mc1.19.jar"
+hash = "506814fe38e5fb97cb41d9c94cbd8ce7b24d1d8cd5edd29498bc1fadf2a2bc6a"
+
+[[files]]
+file = "mods/supermartijn642corelib-1.1.21-forge-mc1.19.2.jar"
+hash = "e6ce9670d69361d19f82652089f5abcbc0f404dadc11de8ddc60339ad8875c56"
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "5e3cbae9fd13c4bd8ce1193afc27af89b5a0c652def1887925abb072317480c1"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "c814b9b22c742ccec85b500611a7937d3a4363ee23de906d581f2d3c9ce1cb44"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "56d97ba817bac06e6154e4bb890f3c16a0dbbc3835a396c75c21caa19f85a53e"
+metafile = true
+
+[[files]]
+file = "mods/the-one-probe.pw.toml"
+hash = "aa38c63caa3bd67c1673ccc3022354d58440c3c7a5c6c83c2fd2930b9eeec562"
+metafile = true
+
+[[files]]
+file = "mods/theoneprobe-1.19-6.2.2.jar"
+hash = "df20e0bb050a4a887c3bf4409e54d11e1f5d1706d401463d5cbcc2797716b4b4"
+
+[[files]]
+file = "mods/xaerominimap-forge-1.19.2-26.3.0.jar"
+hash = "422d277567be0411a3d5154a7f5fd60e8bcb1ec2b95842ecf0b376691e546b98"
+
+[[files]]
+file = "resourcepacks/xearo-zh-cn.pw.toml"
+hash = "eb792fcb8d0b6eba7a230f4e57a5ae9f29d15a273c39be3238a5f5ae8e22d0e8"
+metafile = true

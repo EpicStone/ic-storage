@@ -1,0 +1,13 @@
+name = "Forestry: Community Edition"
+filename = "forestry-1.19.2-1.0.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1708b3b3346c5c802df99bfe3932dcbbe8588f3a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6018329
+project-id = 1056828

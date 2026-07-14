@@ -1,0 +1,13 @@
+name = "Just Enough Items (JEI)"
+filename = "jei-1.19.2-forge-11.8.1.1035.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/PzGk8kW8/jei-1.19.2-forge-11.8.1.1035.jar"
+hash-format = "sha512"
+hash = "5906764fe26609a2946449705da131bcd7aae7bf84cefd558129f64b38dcd8f24db0d2c3496be1e85b07a3df39c51520e271588a91deeb67153cc9630d15b806"
+
+[update]
+[update.modrinth]
+mod-id = "u6dRKJwZ"
+version = "PzGk8kW8"
