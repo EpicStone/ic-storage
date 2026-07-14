@@ -196,6 +196,11 @@ hash = "728c1843aea1060f3a0566000d6a6c50f86e8194f871505752743058bee4c29a"
 metafile = true
 
 [[files]]
+file = "mods/creativecore.pw.toml"
+hash = "0fd10c12dafdf5bc68631af61cbf32e5153be1fde4a98d46840b935b6a2e6e3b"
+metafile = true
+
+[[files]]
 file = "mods/embeddium.pw.toml"
 hash = "c24f52cac1754f1c4632becc987ed39cd5a31c49b79e6a351149b343ac26374b"
 metafile = true
@@ -228,6 +233,11 @@ metafile = true
 [[files]]
 file = "mods/ironchests.pw.toml"
 hash = "91e0cdba87bc20d7cda0758b3ceeb58b7951a45dad0cbeec09dafd7db4acaa1e"
+metafile = true
+
+[[files]]
+file = "mods/itemphysic.pw.toml"
+hash = "688fe7bc125e21fa5c2ba68d904102f6a3741ad859ca1aa2cbebc3082c0d8bcd"
 metafile = true
 
 [[files]]
