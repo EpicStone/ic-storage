@@ -236,11 +236,6 @@ hash = "91e0cdba87bc20d7cda0758b3ceeb58b7951a45dad0cbeec09dafd7db4acaa1e"
 metafile = true
 
 [[files]]
-file = "mods/itemphysic.pw.toml"
-hash = "688fe7bc125e21fa5c2ba68d904102f6a3741ad859ca1aa2cbebc3082c0d8bcd"
-metafile = true
-
-[[files]]
 file = "mods/jei.pw.toml"
 hash = "e91d65f26559e740d84031dd4f8a81d69a4a97efdf7627609b9b2623e9d4f689"
 metafile = true
